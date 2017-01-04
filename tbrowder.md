@@ -1,0 +1,1 @@
+Here I plan to add Emacs lisp recipes that I've learned and use to edit Perl 6 code.
